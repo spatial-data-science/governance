@@ -4,7 +4,6 @@ This document lists the members of the Organization's Steering Committee. Voting
 
 | **NAME** | **Handle** | **Affiliated Organization** |
 | --- | --- | --- |
-| Yomna Eid | @Yomna-Eid | University of Münster |
 |  Martin Fleischmann | @martinfleis | Charles University |
 |  Claudiu Forgaci | @cforgaci | Delft University of Technology |
 |  Maarten Pronk | @evetion | Delft University of Technology |
